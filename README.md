@@ -1,6 +1,6 @@
 # MDMan (엠디맨)
 
-![버전](https://img.shields.io/badge/version-v0.2.2-blue) [![라이선스](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+![버전](https://img.shields.io/badge/version-v0.2.2-blue) [![라이선스](https://img.shields.io/badge/license-MITNC--1.1-green)](LICENSE)
 
 **[Windows x64 다운로드 · MDMan v0.2.2 (ZIP)](https://github.com/park-jun-woo/mdman/releases/download/v0.2.2/mdman-v0.2.2-windows-amd64.zip)**
 
@@ -500,4 +500,4 @@ GOOS=windows GOARCH=amd64 go build -o mdman.exe ./cmd/mdman
 
 ## 라이선스
 
-MDMan은 [MIT 라이선스](LICENSE)로 배포한다. Windows 실행 파일을 배포할 때는 `LICENSE`, [NOTICE](NOTICE), [GO-FAST-NOTICES.txt](GO-FAST-NOTICES.txt)를 함께 제공한다. 별도로 설치하는 MarkItDown과 unhwp에는 각 프로젝트의 라이선스가 적용된다.
+MDMan은 [MITNC-1.1 라이선스](LICENSE)로 배포한다. Windows 실행 파일을 배포할 때는 `LICENSE`, [NOTICE](NOTICE), [GO-FAST-NOTICES.txt](GO-FAST-NOTICES.txt)를 함께 제공한다. 별도로 설치하는 MarkItDown과 unhwp에는 각 프로젝트의 라이선스가 적용된다.
